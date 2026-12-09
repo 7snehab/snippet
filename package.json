@@ -1,5 +1,5 @@
 {
-  "name": "leetcode",
+  "name": "snippet",
   "private": true,
   "scripts": {
     "build": "turbo run build",
